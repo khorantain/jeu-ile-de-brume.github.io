@@ -114,7 +114,7 @@ export function savePlayer()
     };
 
     localStorage.setItem("player:" + id + ":state", JSON.stringify(joueur));
-    const listText = localStorage.getItem("players:index");
+    const listText = localStorage.getItem("player:index");
     let liste;
     if(listText)
     {
@@ -128,7 +128,7 @@ export function savePlayer()
     if (!liste.includes(id))
     {
         liste.push(id);
-        localStorage.setItem("players:index", JSON.stringify(liste));
+        localStorage.setItem("player:index", JSON.stringify(liste));
     }
 }
 
@@ -155,7 +155,7 @@ export function lireIdentifiant()
  */
 export function listeJoueur()
 {
-    const texte = localStorage.getItem("players:index");
+    const texte = localStorage.getItem("player:index");
     if (texte === null)
     {
         return [];
